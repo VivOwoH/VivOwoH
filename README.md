@@ -14,5 +14,5 @@ Ongoing research student, School of Electrical and Computer Engineering, [The Un
 
 - 📡 Research: AI-learned 5G OFDM system, Deep Learning, Nvidia embedding platform, SDR testbeds (OpenAirInterface, USRP)
 - ⚙️ I use daily now: `Python`, `C`, `TypeScript`, `PyTorch`, `TensorFlow`, `Docker`, `Linux`
-- 🛠 Aiso like build game prototypes in `Godot`
-- 💬 `ping` me about **wireless**, **deep learning**, **DSP**, **software engineering**
+- 🛠 Also like build game prototypes in `Godot`
+- 💬 Happy to discuss **wireless**, **deep learning**, **DSP**, **software engineering**
