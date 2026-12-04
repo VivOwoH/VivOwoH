@@ -1,16 +1,18 @@
-## Hi there 👋
+<h3 align="center">Hi there, I'm Vivian 👋</h3>
 
-<!--
-**VivOwoH/VivOwoH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://vivowoh.github.io/">Portfolio</a> •
+  <a href="https://www.linkedin.com/in/wei-ha-a6b6a0207/">LinkedIn</a> •
+  <a href="mailto:viv.weiha@gmail.com">Email</a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Software + Electrical Engineering student ☼ researching deep learning for wireless comms ☾
+
+Ongoing research student, School of Electrical and Computer Engineering, [The University of Sydney](https://www.sydney.edu.au);<br>
+
+- 📡 Research: AI-learned 5G OFDM system, Deep Learning, Nvidia embedding platform, SDR testbeds (OpenAirInterface, USRP)
+- ⚙️ I use daily now: `Python`, `C`, `TypeScript`, `PyTorch`, `TensorFlow`, `Docker`, `Linux`
+- 🛠 Aiso like build game prototypes in `Godot`
+- 💬 `ping` me about **wireless**, **deep learning**, **DSP**, **software engineering**
